@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px 12px; background: #e8eef5; color: #14263d; font: 16px/1.5 Verdana, sans-serif; }
+main { max-width: 620px; margin: auto; padding: 24px; background: #fff; border-top: 8px solid #1b4f8a; }
+h1 { margin: 0; font: bold 1.8rem Georgia, serif; }
+h2 { margin-top: 32px; font: bold 1.3rem Georgia, serif; }
+label, legend { display: block; margin-top: 14px; font-weight: bold; }
+input[type=text], input[type=email], input[type=tel], select { width: 100%; padding: 10px; border: 1px solid #8a9bb0; border-radius: 4px; font: inherit; }
+fieldset { margin: 14px 0 0; padding: 0; border: 0; }
+.choice { display: inline-block; margin: 4px 16px 0 0; font-weight: normal; }
+button { width: 100%; margin-top: 20px; padding: 12px; border: 0; border-radius: 4px; background: #1b4f8a; color: #fff; font: inherit; cursor: pointer; }
+.error { display: block; color: #b00020; }
+.notice { padding: 10px; }
+.bad { background: #fde8ea; color: #b00020; }
+.good { background: #e5f5e8; color: #155724; }
+table { display: block; overflow-x: auto; border-collapse: collapse; }
+th, td { padding: 8px 12px; border: 1px solid #c5d0dd; text-align: left; }
